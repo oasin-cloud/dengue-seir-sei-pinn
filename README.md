@@ -13,3 +13,9 @@ Download the public DengAI benchmark files (`dengue_features_train.csv` and `den
 ```bash
 pip install -r requirements.txt
 python dengue_pinn_v19.py
+```
+Running on an NVIDIA Tesla T4 GPU (~44 minutes) executes the unified 1,000-epoch, 5-seed (`{42, 102, 202, 302, 402}`) evaluation with exact Huber loss (`delta = 5.0`) across San Juan and Iquitos and exports:
+- `Fig1_V19_FullRecon_Reff.pdf`
+- `Fig2_V19_Compartments_Profile.pdf`
+- `Fig3_V19_Blackout_Zoom.pdf`
+- `Fig4_V19_Ablation_Residuals.pdf`
